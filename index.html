@@ -95,10 +95,19 @@
                 <a href="./app/" class="px-6 py-3.5 rounded-2xl bg-[#8B5CF6] hover:opacity-90 text-white text-sm font-extrabold glow-violet transition-all">
                     Entrar a WeaVax Web App →
                 </a>
+                <a data-apk-download href="https://github.com/weavax-app/WeaVax/releases/latest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-[#121216] border border-[#1F1F26] hover:border-[#8B5CF6] text-gray-200 text-sm font-bold transition-all">
+                    <svg class="w-4 h-4 text-[#06B6D4] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    <span>Descargar APK (Android)</span>
+                </a>
                 <a href="#planes" class="px-6 py-3.5 rounded-2xl bg-[#121216] border border-[#1F1F26] hover:border-[#8B5CF6] text-gray-200 text-sm font-bold transition-all">
                     Comparar Gratis vs. Pro
                 </a>
             </div>
+            <p class="text-[11px] text-gray-500">Versión Android directa · Gratis, sin anuncios</p>
 
             <!-- Métricas Clave -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto pt-8">
@@ -604,6 +613,14 @@
                 <a href="./app/" class="px-6 py-3.5 rounded-2xl bg-[#8B5CF6] text-white text-xs font-extrabold shadow-lg">
                     Crear Cuenta Gratis Ahora →
                 </a>
+                <a data-apk-download href="https://github.com/weavax-app/WeaVax/releases/latest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-[#121216] border border-[#1F1F26] hover:border-[#8B5CF6] text-gray-200 text-xs font-bold transition-all">
+                    <svg class="w-4 h-4 text-[#06B6D4] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    <span>Descargar APK (Android)</span>
+                </a>
                 <a href="https://www.instagram.com/weavax.app/" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-2xl bg-[#121216] border border-[#1F1F26] hover:border-[#8B5CF6] text-gray-200 text-xs font-bold">
                     Activar Prueba WeaVax Pro (@weavax.app)
                 </a>
@@ -628,5 +645,11 @@
         </div>
     </footer>
 
+    <script>
+        const APK_DOWNLOAD_URL = 'https://github.com/weavax-app/WeaVax/releases/latest';
+        document.querySelectorAll('[data-apk-download]').forEach((el) => {
+            el.setAttribute('href', APK_DOWNLOAD_URL);
+        });
+    </script>
 </body>
 </html>
