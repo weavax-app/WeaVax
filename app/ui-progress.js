@@ -90,7 +90,7 @@ export function renderProgressModule() {
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 <div class="p-5 rounded-2xl bg-white dark:bg-[#181824] border border-gray-200 dark:border-[#28283C] space-y-2">
                     <div class="flex justify-between items-center">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-gray-400">Nivel LifeOS</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-gray-400">Nivel WeaVax Core</span>
                         <span class="text-xs font-extrabold text-accent">Nivel ${level}</span>
                     </div>
                     <div class="text-2xl font-black">${xp} <span class="text-xs font-normal text-gray-400">XP total</span></div>

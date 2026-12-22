@@ -27,8 +27,8 @@ function triggerWeavaxNotification(uniqueKey, title, body, navTarget = 'dashboar
         try {
             const n = new Notification(title, {
                 body,
-                icon: '../weavax_logo.png',
-                badge: '../weavax_logo.png'
+                icon: '../public/core.png',
+                badge: '../public/core.png'
             });
             n.onclick = () => {
                 window.focus();
@@ -55,7 +55,7 @@ export function showInAppNotificationToast(title, body, navTarget = 'dashboard')
     const toast = document.createElement('div');
     toast.className = 'pointer-events-auto p-4 rounded-2xl bg-[#181824] border border-accent shadow-2xl flex items-start space-x-3 transition-all duration-300';
     toast.innerHTML = `
-        <img src="../weavax_logo.png" class="w-9 h-9 rounded-xl object-contain bg-[#0A0A0F] p-1 border border-accent/40 shrink-0">
+        <img src="../public/core.png" class="w-9 h-9 rounded-xl object-contain bg-[#0A0A0F] p-1 border border-accent/40 shrink-0">
         <div class="flex-1 min-w-0">
             <div class="flex items-center justify-between gap-2">
                 <span class="text-[10px] font-extrabold uppercase tracking-wider text-accent">WeaVax · Recordatorio</span>
@@ -170,6 +170,6 @@ window.testWeavaxNotification = () => {
         'settings'
     );
     if ('Notification' in window && Notification.permission === 'granted') {
-        new Notification('WeaVax LifeOS', { body: 'Notificaciones nativas activas.', icon: '../weavax_logo.png' });
+        new Notification('WeaVax Core', { body: 'Notificaciones nativas activas.', icon: '../public/core.png' });
     }
 };

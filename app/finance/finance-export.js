@@ -257,7 +257,7 @@ window.executeDynamicExcelExport = async (e) => {
         const budgets = window.state?.budgets || [];
 
         const wb = new window.ExcelJS.Workbook();
-        wb.creator = 'WeaVax LifeOS';
+        wb.creator = 'WeaVax Core';
         wb.created = new Date();
 
         const thinBorder = {

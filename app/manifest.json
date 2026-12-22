@@ -1,6 +1,6 @@
 {
-  "name": "WeaVax · LifeOS",
-  "short_name": "WeaVax",
+  "name": "WeaVax Core",
+  "short_name": "WeaVax Core",
   "description": "Sistema operativo personal de hábitos, finanzas, agenda y entrenamiento sincronizado.",
   "start_url": "/app/",
   "scope": "/app/",
